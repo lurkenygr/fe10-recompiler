@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Wii Static Recompiler
+Comment=Recompile Nintendo Wii dumps into native Linux x86_64 binaries
+Exec=wii-recomp-gui
+Icon=wii-recomp
+Categories=Development;Emulator;
+Terminal=false
+StartupNotify=true

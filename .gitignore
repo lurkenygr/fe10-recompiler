@@ -1,0 +1,24 @@
+# Build artifacts
+build/
+build_win/
+AppDir/
+releases/
+packaging/tools/
+
+# Compiled binaries & archives
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.AppImage
+*.zip
+*.tar.gz
+
+# Python / OS / IDE
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
